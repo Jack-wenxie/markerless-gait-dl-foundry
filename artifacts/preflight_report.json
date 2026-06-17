@@ -1,0 +1,25 @@
+{
+  "as_of": "2026-06-16",
+  "downloads_performed": true,
+  "source_page": "https://simtk.org/projects/opencap",
+  "source_page_result": {
+    "visible_packages": [
+      "FieldStudy.zip",
+      "LabValidation_withoutVideos.zip",
+      "LabValidation_withVideos.zip"
+    ],
+    "notes": "Public page says LabValidation includes processed OpenSim models, IK, ID, muscle-driven simulations and is provided with and without RGB videos."
+  },
+  "prepared_package": {
+    "package": "LabValidation_withoutVideos.zip",
+    "zip_path": "data/raw/opencap/LabValidation_withoutVideos.zip",
+    "zip_size_bytes": 3029832907,
+    "zip_sha256": "3290d485124fd12c85dd3bc9ee851f3a0530ad0ff58bc396973e665dd6d28187",
+    "extracted_path": "data/raw/opencap/LabValidation_withoutVideos",
+    "extracted_file_count": 11141,
+    "extracted_dir_count": 820,
+    "extracted_size_bytes": 7657562907
+  },
+  "runtime_download_policy": "no runtime download; package was prepared before execution",
+  "boundary": "ready_without_runtime_download"
+}

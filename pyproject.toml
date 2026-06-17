@@ -1,0 +1,12 @@
+[project]
+name = "markerless-gait-dl-foundry"
+version = "0.1.0"
+description = "Markerless gait pose-to-biomechanics scaffold with reproducible verification checks"
+requires-python = ">=3.12"
+dependencies = [
+  "numpy",
+  "pandas"
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]

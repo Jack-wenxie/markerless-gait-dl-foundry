@@ -1,0 +1,107 @@
+{
+  "schema_version": "real-opencap-0.1",
+  "generated_at_utc": "2026-06-17T09:00:20.078167+00:00",
+  "claim_boundary": "single OpenCap subject2/walking1 day-1 benchmark; no model training",
+  "metrics": {
+    "joint_angle_rmse_deg_mean": 7.300845433302371,
+    "event_f1": 0.9166666666666666,
+    "phase_mae_s": 0.026666666666666682,
+    "marker_error_rms_mean_m": 0.011546504620253164,
+    "marker_error_max_m": 0.02790194
+  },
+  "thresholds": {
+    "joint_angle_rmse_deg_mean_max": 8.0,
+    "event_f1_min": 0.75,
+    "phase_mae_s_max": 0.05,
+    "marker_error_rms_mean_m_max": 0.02,
+    "marker_error_max_m_max": 0.05
+  },
+  "joint_rmse_by_column": {
+    "hip_flexion_r": 11.068409778481,
+    "hip_flexion_l": 10.819554698128831,
+    "knee_angle_r": 5.642389563582717,
+    "knee_angle_l": 4.578312861797401,
+    "ankle_angle_r": 5.417399147941049,
+    "ankle_angle_l": 6.279006549883229
+  },
+  "selected_trial": {
+    "dataset": "OpenCap/SimTK LabValidation_withoutVideos",
+    "subject": "subject2",
+    "task": "walking1",
+    "reference": "data/raw/opencap/LabValidation_withoutVideos/subject2/OpenSimData/Mocap/IK/walking1.mot",
+    "predicted": "data/raw/opencap/LabValidation_withoutVideos/subject2/OpenSimData/Video/OpenPose_highAccuracy/5-cameras/IK/walking1.mot",
+    "marker_error": "data/raw/opencap/LabValidation_withoutVideos/subject2/OpenSimData/Video/OpenPose_highAccuracy/5-cameras/IK/walking1_ik_marker_errors.sto",
+    "reference_rows": 158,
+    "predicted_rows": 158,
+    "time_start_s": 0.0,
+    "time_end_s": 1.57,
+    "time_vectors_identical": true,
+    "max_abs_time_diff_s": 0.0,
+    "time_alignment_tolerance_s": 1e-12,
+    "joint_columns": [
+      "hip_flexion_r",
+      "hip_flexion_l",
+      "knee_angle_r",
+      "knee_angle_l",
+      "ankle_angle_r",
+      "ankle_angle_l"
+    ],
+    "package_zip_sha256": "3290d485124fd12c85dd3bc9ee851f3a0530ad0ff58bc396973e665dd6d28187"
+  },
+  "event_proxy": {
+    "definition": "local extrema of right/left knee flexion from markerless IK compared with Mocap IK",
+    "tolerance_s": 0.1,
+    "min_separation_s": 0.25,
+    "predicted_events": {
+      "right_knee_flexion_max": [
+        0.04,
+        0.91,
+        1.45
+      ],
+      "right_knee_flexion_min": [
+        0.49,
+        1.2
+      ],
+      "left_knee_flexion_max": [
+        0.19,
+        0.69,
+        1.56
+      ],
+      "left_knee_flexion_min": [
+        0.54,
+        1.08
+      ]
+    },
+    "reference_events": {
+      "right_knee_flexion_max": [
+        0.06,
+        0.9,
+        1.48
+      ],
+      "right_knee_flexion_min": [
+        0.46,
+        1.23
+      ],
+      "left_knee_flexion_max": [
+        0.19,
+        0.78,
+        1.12
+      ],
+      "left_knee_flexion_min": [
+        0.54,
+        1.11
+      ]
+    },
+    "matched_abs_time_differences_s": [
+      0.0,
+      0.09000000000000008,
+      0.0,
+      0.030000000000000027,
+      0.019999999999999997,
+      0.010000000000000009,
+      0.030000000000000027,
+      0.02999999999999997,
+      0.030000000000000027
+    ]
+  }
+}

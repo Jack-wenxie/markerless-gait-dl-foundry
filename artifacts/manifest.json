@@ -1,0 +1,30 @@
+{
+  "project": "markerless-gait-dl-foundry",
+  "raw_root": "data/raw/opencap/LabValidation_withoutVideos",
+  "files": [
+    {
+      "path": "data/raw/opencap/LabValidation_withoutVideos.zip",
+      "repo_relative_source": "data/raw/opencap/LabValidation_withoutVideos.zip",
+      "sha256": "3290d485124fd12c85dd3bc9ee851f3a0530ad0ff58bc396973e665dd6d28187",
+      "size_bytes": 3029832907
+    },
+    {
+      "path": "data/raw/opencap/LabValidation_withoutVideos/subject2/OpenSimData/Mocap/IK/walking1.mot",
+      "repo_relative_source": "data/raw/opencap/LabValidation_withoutVideos/subject2/OpenSimData/Mocap/IK/walking1.mot",
+      "sha256": "25074ce686a0a8b88fe741274a3813316e17c592bcdc6ec4d43b53a678965a1d",
+      "size_bytes": 97589
+    },
+    {
+      "path": "data/raw/opencap/LabValidation_withoutVideos/subject2/OpenSimData/Video/OpenPose_highAccuracy/5-cameras/IK/walking1.mot",
+      "repo_relative_source": "data/raw/opencap/LabValidation_withoutVideos/subject2/OpenSimData/Video/OpenPose_highAccuracy/5-cameras/IK/walking1.mot",
+      "sha256": "cd4b6b6017c2a8a6331d9965d9e4c29dc4e665e0401f8093eaf5888ef8896a26",
+      "size_bytes": 97589
+    },
+    {
+      "path": "data/raw/opencap/LabValidation_withoutVideos/subject2/OpenSimData/Video/OpenPose_highAccuracy/5-cameras/IK/walking1_ik_marker_errors.sto",
+      "repo_relative_source": "data/raw/opencap/LabValidation_withoutVideos/subject2/OpenSimData/Video/OpenPose_highAccuracy/5-cameras/IK/walking1_ik_marker_errors.sto",
+      "sha256": "97c159c8c3276df512a18840886f5bac56f85f4fbe0de7ab64670ce8249788e1",
+      "size_bytes": 11050
+    }
+  ]
+}

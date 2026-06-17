@@ -1,0 +1,59 @@
+{
+  "schema_version": "real-opencap-0.1",
+  "generated_at_utc": "2026-06-17T09:00:20.078167+00:00",
+  "selected_trial": {
+    "dataset": "OpenCap/SimTK LabValidation_withoutVideos",
+    "subject": "subject2",
+    "task": "walking1",
+    "reference": "data/raw/opencap/LabValidation_withoutVideos/subject2/OpenSimData/Mocap/IK/walking1.mot",
+    "predicted": "data/raw/opencap/LabValidation_withoutVideos/subject2/OpenSimData/Video/OpenPose_highAccuracy/5-cameras/IK/walking1.mot",
+    "marker_error": "data/raw/opencap/LabValidation_withoutVideos/subject2/OpenSimData/Video/OpenPose_highAccuracy/5-cameras/IK/walking1_ik_marker_errors.sto",
+    "reference_rows": 158,
+    "predicted_rows": 158,
+    "time_start_s": 0.0,
+    "time_end_s": 1.57,
+    "time_vectors_identical": true,
+    "max_abs_time_diff_s": 0.0,
+    "time_alignment_tolerance_s": 1e-12,
+    "joint_columns": [
+      "hip_flexion_r",
+      "hip_flexion_l",
+      "knee_angle_r",
+      "knee_angle_l",
+      "ankle_angle_r",
+      "ankle_angle_l"
+    ],
+    "package_zip_sha256": "3290d485124fd12c85dd3bc9ee851f3a0530ad0ff58bc396973e665dd6d28187"
+  },
+  "data_summary": {
+    "data_root": "data/raw/opencap/LabValidation_withoutVideos",
+    "file_count": 11141,
+    "dir_count": 820,
+    "size_bytes": 7657562907,
+    "subjects": [
+      "subject10",
+      "subject11",
+      "subject2",
+      "subject3",
+      "subject4",
+      "subject5",
+      "subject6",
+      "subject7",
+      "subject8",
+      "subject9"
+    ],
+    "suffix_counts": {
+      ".mot": 2830,
+      ".xml": 2320,
+      ".sto": 2070,
+      ".trc": 1700,
+      ".npy": 840,
+      ".ini": 821,
+      ".yaml": 250,
+      ".osim": 220,
+      ".cpp": 40,
+      ".dll": 40,
+      ".log": 10
+    }
+  }
+}
